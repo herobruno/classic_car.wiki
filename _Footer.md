@@ -1,4 +1,10 @@
-# CONFIGURAÇÕES
+
+***
+
+# ARQUIVO PRINCIPAL INDEX.JS
+
+***
+
 
 
 ## Configurando a sessão do usuário
