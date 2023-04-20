@@ -2,8 +2,8 @@
 ***
 
 
-ARQUIVO DB.JS
-Conexão com o banco de dados utilizando o sequelize
+# ARQUIVO DB.JS
+# Conexão com o banco de dados utilizando o sequelize
 
 ***
 const Sequelize = require('sequelize');
