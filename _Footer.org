@@ -1,5 +1,5 @@
 ----
-**# ARQUIVO PRINCIPAL**
+ARQUIVO PRINCIPAL
 ----
 
 CONFIGURAÇÕES
@@ -16,12 +16,12 @@ app.use(session({
 }));
 
 
-// Configurando o template engine EJS e a pasta de arquivos estáticos
+* // Configurando o template engine EJS e a pasta de arquivos estáticos
 app.set('view engine', 'ejs');
 app.use(express.static('public'));
 
 
-// Configurando o body-parser para receber dados do formulário via POST
+* // Configurando o body-parser para receber dados do formulário via POST
 app.use(bodyParser.urlencoded({ extended: false }));
 app.use(bodyParser.json());
 
