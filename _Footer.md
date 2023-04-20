@@ -1,4 +1,4 @@
-// Configurando a sessão do usuário
+**// Configurando a sessão do usuário**
 app.use(session({
 
   cookie: { maxAge: 10000000000000000000 },
