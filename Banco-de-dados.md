@@ -18,8 +18,8 @@ module.exports = connection;
 
 ***
 
-ARQUIVO CADASTRO.JS
-Criar tabelas no mysql
+# ARQUIVO CADASTRO.JS
+# Criar tabelas no mysql
 
 ***
 const db = require("./db");
