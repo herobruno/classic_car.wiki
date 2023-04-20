@@ -41,7 +41,7 @@ app.get('/', (req, res) => {
 app.get('/carro2', (req, res) => {
   res.render('index', { carro: carro2 });
 });
-# ROTAS
+
 ## ROTA PRINCIPAL
 app.get("/", (req, res) => {
 
