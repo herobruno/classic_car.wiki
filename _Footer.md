@@ -17,8 +17,8 @@ app.use(session({
 
 
 * // Configurando o template engine EJS e a pasta de arquivos estáticos
-app.set('view engine', 'ejs');
-app.use(express.static('public'));
+### app.set('view engine', 'ejs');
+### app.use(express.static('public'));
 
 
 = * // Configurando o body-parser para receber dados do formulário via POST
