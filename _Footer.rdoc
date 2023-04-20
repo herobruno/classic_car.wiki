@@ -1,9 +1,6 @@
-----
 
-----
-----
 * ARQUIVO PRINCIPAL
-----
+
 
 CONFIGURAÇÕES
 // Configurando a sessão do usuário
@@ -24,7 +21,7 @@ app.set('view engine', 'ejs');
 app.use(express.static('public'));
 
 
-* // Configurando o body-parser para receber dados do formulário via POST
+= * // Configurando o body-parser para receber dados do formulário via POST
 app.use(bodyParser.urlencoded({ extended: false }));
 app.use(bodyParser.json());
 
