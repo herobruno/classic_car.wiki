@@ -1,6 +1,6 @@
-
+* _
 * ARQUIVO PRINCIPAL
-
+. 
 
 CONFIGURAÇÕES
 // Configurando a sessão do usuário
