@@ -1,3 +1,7 @@
+***
+
+# Modelo Relacional
+![image](https://user-images.githubusercontent.com/125412241/236077248-cd6161b5-e7c0-4ce8-96e0-1087d822e022.png)
 
 ***
 
