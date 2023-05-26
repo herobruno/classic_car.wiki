@@ -74,3 +74,35 @@ User.hasOne(Profile, { foreignKey: 'user_id' });
 Profile.belongsTo(User, { foreignKey: 'user_id' });
 
 module.exports = User;
+***
+# ARQUIVO Profile
+# Criar tabelas no mysql
+
+const Profile = connection.define('Profile', {
+
+  nome_completo: {
+
+    type: Sequelize.STRING,
+
+    allowNull: false,
+  },
+
+  data_nasc: {
+
+    type: Sequelize.DATEONLY,
+
+    allowNull: false,
+
+  },
+  user_id: {
+
+    type: Sequelize.INTEGER,
+
+    allowNull: false,
+
+    unique: true,
+
+  },
+});
+
+module.exports = Profile;
