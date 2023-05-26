@@ -24,40 +24,53 @@ module.exports = connection;
 
 ***
 
-# ARQUIVO CADASTRO.JS
+# ARQUIVO Users
 # Criar tabelas no mysql
 
 ***
-const db = require("./db");
+const User = connection.define('User', {
+  id: {
 
-// Importa a biblioteca Sequelize
-const Sequelize = require("sequelize");
+    type: Sequelize.INTEGER,
 
-// Define o modelo da tabela 'Users'
-const cadastro = db.define('Users', {
+    autoIncrement: true,
 
-id: {
-type: Sequelize.INTEGER,
+    allowNull: false,
 
-autoIncrement: true,
+    primaryKey: true,
+  },
 
-allowNull: false,
+  email: {
 
-primaryKey: true,
+    type: Sequelize.STRING,
 
-},
-email: {
+    allowNull: false,
 
-type: Sequelize.STRING,
+  },
+  password: {
 
-allowNull: false,
+    type: Sequelize.STRING,
 
-},
-password: {
+    allowNull: false,
+  },
+  createdAt: {
 
-type: Sequelize.STRING,
+    type: Sequelize.DATE,
 
-allowNull: false,
-}
+    allowNull: false,
+  },
+  updatedAt: {
 
+    type: Sequelize.DATE,
+
+    allowNull: false,
+  },
 });
+
+// Defina a relação entre User e Profile
+
+User.hasOne(Profile, { foreignKey: 'user_id' });
+
+Profile.belongsTo(User, { foreignKey: 'user_id' });
+
+module.exports = User;
