@@ -12,7 +12,7 @@
 # ARQUIVO DB.JS
 # Conexão com o banco de dados utilizando o sequelize
 
-***
+
 const Sequelize = require('sequelize');
 
 const connection = new Sequelize('sistemadecadastro','root','02107512',{
@@ -28,7 +28,7 @@ module.exports = connection;
 # ARQUIVO Users
 # Criar tabelas no mysql
 
-***
+
 const User = connection.define('User', {
   id: {
 
@@ -107,3 +107,102 @@ const Profile = connection.define('Profile', {
 });
 
 module.exports = Profile;
+***
+# ARQUIVO Carros.js
+# Criar tabelas no mysql
+
+const Carros = connection.define('Carros', {
+
+  nome: {
+    type: DataTypes.STRING,
+
+    allowNull: false
+  },
+
+  marca: {
+
+    type: DataTypes.STRING,
+
+    allowNull: false
+
+  },
+
+  imagem: {
+
+    type: DataTypes.TEXT, // Use o tipo TEXT para armazenar imagens mais longas
+
+    allowNull: false,
+
+  },
+
+});
+
+
+(async () => {
+
+  await Carros.sync();
+
+})();
+
+module.exports = Carros;
+***
+# ARQUIVO Proposta.js
+# Criar tabelas no mysql
+const Proposta = connection.define('Proposta', {
+
+  // Definição dos atributos do modelo Proposta
+  id: {
+
+    type: Sequelize.INTEGER,
+
+    autoIncrement: true,
+
+    allowNull: false,
+
+    primaryKey: true,
+
+  },
+  nome: {
+
+    type: Sequelize.STRING,
+
+    allowNull: false,
+  },
+
+  email: {
+
+    type: Sequelize.STRING,
+
+    allowNull: false,
+
+  },
+  proposta: {
+
+    type: Sequelize.TEXT,
+
+  },
+
+  createdAt: {
+
+    type: Sequelize.DATE,
+
+    allowNull: false,
+
+    defaultValue: Sequelize.literal('CURRENT_TIMESTAMP'),
+
+  },
+
+  updatedAt: {
+
+    type: Sequelize.DATE,
+
+    allowNull: false,
+
+    defaultValue: Sequelize.literal('CURRENT_TIMESTAMP'),
+
+  },
+})
+
+
+
+module.exports = Proposta;
