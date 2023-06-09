@@ -4,13 +4,16 @@
 
 -Download do  catálogo   
    
--buscar o carro
+-Buscar o carro
 
--cadastro de usuário
+-Cadastro de usuário
 
--detalhes do carro para fechar proposta 
+-Detalhes do carro para fechar proposta 
 
--redes sociais para linkar
+-Redes sociais para linkar
 
+-Suporte
+
+-Criação de novos carros através de uma interface
 
 ***
