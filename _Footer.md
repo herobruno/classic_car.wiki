@@ -107,7 +107,7 @@ app.get('/info', async (req, res) => {
 app.get('/carro-info', (req, res) => {
 
 
-#ROTAS POST
+# ROTAS POST
 
 //Rota post para cadastrar o usuario no banco de dados
 
