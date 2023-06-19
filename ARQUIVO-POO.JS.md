@@ -43,9 +43,9 @@ class Carro {
   }
 }
   
-const carro1 = new Carro('Fusca', 'R$ 45.000', 'Rio de Janeiro', ['Um clássico em excelente estado de conservação.'], '../assets/carro3.png');
+const carro1 = new Carro('Porche', 'R$ 45.000', 'Rio de Janeiro', [' Um clássico em excelente estado de conservação. Esse modelo icônico é perfeito para os amantes de carros vintage. Com um design elegante e uma história rica, o Fusca é um verdadeiro símbolo de estilo e confiabilidade. Seu motor potente e sua dirigibilidade suave tornam cada viagem uma experiência única. Não perca a oportunidade de adquirir esse tesouro automobilístico.'], '../assets/carro3.png');
 
-const carro2 = new Carro('Chevette', 'R$ 65.433', 'Santiago', ['Sed facilisis nisi ac dolor gravida consequat.'], '../assets/carro1.webp');
+
   
  
   module.exports = Carro;
