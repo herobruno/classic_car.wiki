@@ -3,7 +3,7 @@
 
 
 
-# Onde define os carros para utilizar nas funcionalidade e templates
+# Onde define os carros para utilizar nos templates
 
 ***
 
