@@ -10,7 +10,7 @@
 
 -Detalhes do carro 
 
-- formulário para fechar proposta
+-formulário para fechar proposta
 
 -Redes sociais para linkar
 
