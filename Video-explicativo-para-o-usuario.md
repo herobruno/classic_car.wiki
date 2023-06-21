@@ -1,1 +1,1 @@
-https://www.mediafire.com/file/cfttwjp67may5ko/2023-06-19_12-49-11.mp4/file
+https://www.mediafire.com/file/sc4j190qmhj59w9/videoclass.mp4/file
