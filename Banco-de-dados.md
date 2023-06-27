@@ -1,7 +1,8 @@
 ***
 
 # Modelo Relacional
-![image](https://github.com/herobruno/classic_car/assets/125412241/180bd29a-2214-4e90-b939-670dc8f4ace3)
+![image](https://github.com/herobruno/classic_car/assets/125412241/cfac24a3-2896-4841-aa29-c29259fd7580)
+
 
 
 
