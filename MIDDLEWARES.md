@@ -1,8 +1,8 @@
 
 ***
 
-arquivo userauth.JS, serve como autenticação através de uma lógica simples  e pode utilizar em rotas para impedir que usuários entrem 
-### 
+### Arquivo Userauth.JS, serve como autenticação através de uma lógica simples  utilizado em algumas rotas para forças o usuário a fazer o login.
+
 
 ***
 
@@ -21,3 +21,11 @@ function userauth (req , res , next){
 }
 
 module.exports = userauth;
+
+
+***
+
+### Arquivo Adminauth.js, serve como autenticação através de uma lógica simples  separa admin de usuários comuns. 
+
+
+***
