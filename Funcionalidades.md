@@ -10,7 +10,7 @@
 
 -Detalhes do carro 
 
--formulário para fechar proposta
+-Formulário para fechar proposta
 
 -Redes sociais para linkar
 
@@ -18,6 +18,12 @@
 
 -Criação de novos carros através de uma interface
 
--criação de carros através de programação orientada ao objeto
+-Exclusão de carros através de uma interface
+
+-Formulário para vender veículos
+
+-Sobre nós
+
+- Fotos do veículo
 
 ***
