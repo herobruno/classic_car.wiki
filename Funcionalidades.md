@@ -24,6 +24,6 @@
 
 -Sobre nós
 
-- Fotos do veículo
+-Fotos do veículo
 
 ***
